@@ -1,858 +1,858 @@
-https://developer.mozilla.org/docs/Web/API/AudioNode/connect has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSS has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSS has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSSMediaRule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSSRule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSSRule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSSRule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/CSSRule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/DOMHighResTimeStamp has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/DataTransferItem has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Document/origin has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element/ongotpointercapture has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element/onlostpointercapture has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element/releasePointerCapture has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Element/setPointerCapture has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/FontFace/display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Gamepad has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Gamepad has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointercancel has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerdown has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerenter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerleave has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointermove has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerout has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerup has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLAnchorElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLAreaElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLCanvasElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement/allowPaymentRequest has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement/referrerPolicy has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLImageElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLImageElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLMediaElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLMediaElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/seekable has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLSourceElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/HTMLVideoElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/History has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/direction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/key has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/primaryKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/source has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/advance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/continue has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/delete has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursor/update has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue/value has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/name has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/objectStoreNames has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/onabort has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/onerror has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/onversionchange has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/version has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/close has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/createObjectStore has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/deleteObjectStore has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBDatabase/transaction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBFactory has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBFactory/cmp has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBFactory/deleteDatabase has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBFactory/open has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/keyPath has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/multiEntry has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/name has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/objectStore has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/unique has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/count has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/getAllKeys has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/getKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/openCursor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBIndex/openKeyCursor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lower has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerOpen has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upper has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperOpen has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/bound has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/includes has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerBound has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/only has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperBound has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/autoIncrement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/indexNames has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/keyPath has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/name has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/transaction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/add has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/clear has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/count has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/createIndex has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/delete has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/deleteIndex has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/get has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/index has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/openCursor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBObjectStore/put has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/onblocked has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/onupgradeneeded has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/error has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/onerror has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/onsuccess has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/readyState has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/result has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/source has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBRequest/transaction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/db has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/error has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/mode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/ObjectStoreNames has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/onabort has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/oncomplete has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/onerror has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/abort has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBTransaction/objectStore has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/newVersion has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/oldVersion has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MediaStreamTrack has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MediaStreamTrack/applyConstraints has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MouseEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MouseEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MouseEvent/pageX has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/MouseEvent/pageY has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/NodeList/forEach has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/clearMarks has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/clearMeasures has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/getEntries has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/getEntriesByName has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/getEntriesByType has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/mark has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/measure has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Performance/now has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceEntry has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceEntry/duration has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceEntry/entryType has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceEntry/name has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceEntry/startTime has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceMark has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PerformanceMeasure has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/PointerEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerId has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/pressure has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltX has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltY has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/PointerEvent/isPrimary has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/addIceCandidate has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/setLocalDescription has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/setRemoteDescription has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Range has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Range has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAngle has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimateElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimateMotionElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimateTransformElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimatedString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimatedString/animVal has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimatedString/baseVal has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimationElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/targetElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGCircleElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGClipPathElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGDefsElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGDescElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGEllipseElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEDistantLightElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEFuncAElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEFuncBElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEFuncGElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEFuncRElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEImageElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEMergeNodeElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFETileElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFilterElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGFilterPrimitiveStandardAttributes has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGForeignObjectElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGGElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGGradientElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGImageElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGLineElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGLinearGradientElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGMPathElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGMaskElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGMetadataElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGNumber has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGPathElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGPatternElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGPolygonElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGPolylineElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGRadialGradientElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGRect has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGRectElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGSVGElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGScriptElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGSetElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGStopElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGStyleElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGSwitchElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGSymbolElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTSpanElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTests has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTextContentElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTextElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTextPathElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTextPositioningElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGTitleElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGURIReference has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGUnitTypes has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGUseElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGViewElement has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/SVGZoomAndPan has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/addRange has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/anchorNode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/anchorOffset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/collapse has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/collapseToStart has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/collapseToEnd has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/containsNode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/deleteFromDocument has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/removeAllRanges has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/extend has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/focusNode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/focusOffset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/isCollapsed has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/rangeCount has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/removeRange has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/removeAllRanges has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/selectAllChildren has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Selection/collapse has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/ServiceWorkerRegistration has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/StaticRange has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/clientX has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/clientY has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/identifier has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/pageX has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/pageY has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/screenX has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/screenY has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Touch/target has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/altKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/changedTouches has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/ctrlKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/metaKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/shiftKey has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/targetTouches has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchEvent/touches has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchList has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchList/length has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/TouchList/item has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/URL has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/URL/createObjectURL has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindBuffer has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindFramebuffer has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindTexture has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/checkFramebufferStatus has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getBufferParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getFramebufferAttachmentParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getProgramParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getRenderbufferParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getTexParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getUniform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getVertexAttrib has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/isEnabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/pixelStorei has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/pixelStorei has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/renderbufferStorage has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texImage2D has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texParameter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texSubImage2D has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Window/getSelection has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Window/open has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/Window/requestAnimationFrame has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/clearInterval has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/clearTimeout has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/fetch has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/indexedDB has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/setInterval has multiple spec URLs
-https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/setTimeout has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@font-face/font-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@import has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@import has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/aspect-ratio has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/color-index has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/device-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/grid has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/monochrome has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/orientation has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/scan has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@media/width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@page has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@page has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/@viewport has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-items has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-items has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-self has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/align-self has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/all has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-attachment has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-clip has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-image has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-position has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background-repeat has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/background has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-bottom-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-bottom-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-bottom-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-left-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-left-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-left-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-right-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-right-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-right-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-top-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-top-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-top-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/border has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-inside has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/break-inside has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/caption-side has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/clear has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/clip-path has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#Color_keywords has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#Color_keywords has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgb() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgb() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgb() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgb() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#hsl() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#hsl() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgba() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#rgba() has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#currentColor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#currentColor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#transparent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/color_value#transparent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-gap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/column-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/url has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/counter-increment has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/counter-reset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/cursor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/direction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/float has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/float has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-family has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-family has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-size has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-size has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-stretch has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-weight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-weight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font-weight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/font has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/fit-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/fit-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/image-orientation has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/justify-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/justify-content has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/letter-spacing has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/letter-spacing has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/letter-spacing has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/line-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/list-style-image has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/list-style-position has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/list-style-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/list-style-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/list-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin-top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/margin has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/mask has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/max-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/max-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/max-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/max-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-height has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/min-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/object-fit has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/opacity has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/orphans has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/orphans has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-color has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-offset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/outline has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/overflow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/overflow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-bottom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding-top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/padding has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/page-break-after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/page-break-after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/page-break-before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/page-break-before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/page-break-inside has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/pointer-events has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/position has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/quotes has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/resize has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/image has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/length has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/length has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-align has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-align has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-align has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-combine-upright has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-decoration has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-indent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-indent has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-overflow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-rendering has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-shadow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/text-transform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/top has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/touch-action has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/touch-action has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/transform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/unicode-bidi has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/vertical-align has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/visibility has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/visibility has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/visibility has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/white-space has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/widows has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/widows has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/word-spacing has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/word-spacing has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/writing-mode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/z-index has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:active has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:active has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:active has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Adjacent_sibling_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Adjacent_sibling_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::after has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Attribute_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Attribute_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::before has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:checked has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:checked has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:checked has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Child_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Child_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Class_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Class_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:default has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:default has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Descendant_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:dir has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:disabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:disabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:disabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:empty has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:enabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:enabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:enabled has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:first-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:first-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-letter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-letter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-letter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-line has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-line has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::first-line has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:first-of-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:first has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:focus has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:focus has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:focus has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/General_sibling_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:hover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:hover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:hover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/ID_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/ID_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:in-range has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:indeterminate has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:indeterminate has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:invalid has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:lang has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:lang has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:last-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:last-of-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:left has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:link has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:link has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:link has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/::marker has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:not has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:nth-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:nth-last-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:nth-last-of-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:nth-of-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:only-child has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:only-of-type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:optional has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:optional has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:out-of-range has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:read-only has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:read-write has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:required has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:required has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:right has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:root has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:target has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:target has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Type_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Type_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Universal_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/Universal_selectors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:valid has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:visited has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:visited has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/:visited has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/attr has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/inherit has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/inherit has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/initial has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/unset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/image has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/integer has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/length has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/length has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/number has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/percentage has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/position_value has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/position_value has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/resolution has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/resolution has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/string has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/time has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/single-transition-timing-function has multiple spec URLs
-https://developer.mozilla.org/docs/Web/CSS/url has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/a has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/area has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/iframe has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/iframe has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/img has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/link has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/link has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/meta has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/script has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Element/slot has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Global_attributes/contenteditable has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Global_attributes/hidden has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTML/Global_attributes/slot has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/base-uri has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/connect-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/default-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/font-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/form-action has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/frame-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/img-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/media-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/object-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/plugin-types has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/sandbox has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/script-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/style-src has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Type has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Keep-Alive has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Origin has multiple spec URLs
-https://developer.mozilla.org/docs/Web/HTTP/Headers/Trailer has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/toLocaleString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/toLocaleLowerCase has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/toLocaleUpperCase has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/CompileError has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/LinkError has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/RuntimeError has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Functions/arguments/@@iterator has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_array_literals has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_function_calls has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_object_literals has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/default has multiple spec URLs
-https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/default has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/maction has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-dir has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-display has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-href has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-mathbackground has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-mathcolor has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-overflow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/menclose has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/merror has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mfenced has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mfrac has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mglyph has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mi has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mlabeledtr has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mmultiscripts has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mn has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mo has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mpadded has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mphantom has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mroot has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mrow has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/ms has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mspace has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/msqrt has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-decimalpoint has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-dir has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-displaystyle has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-infixbreakstyle has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptlevel has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptminsize has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptsizemultiplier has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/msub has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/msubsup has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/msup has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mtable has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mtd has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mtext has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/mtr has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/munder has multiple spec URLs
-https://developer.mozilla.org/docs/Web/MathML/Element/munderover has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/clip has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/clip-path has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/color-interpolation has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/fill has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/fill has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/fill has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-opacity has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-rule has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/mask has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/pointer-events has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-dasharray has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-dashoffset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linejoin has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-miterlimit has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-opacity has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-width has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/transform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/transform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Attribute/transform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/a has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/a has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/animate has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/animateMotion has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/animateTransform has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/circle has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/clipPath has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/defs has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/desc has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/ellipse has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feBlend has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feColorMatrix has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feComponentTransfer has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feComposite has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feConvolveMatrix has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feDiffuseLighting has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feDisplacementMap has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feDistantLight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feFlood has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feFuncA has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feFuncB has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feFuncG has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feFuncR has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feGaussianBlur has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feImage has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feMerge has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feMergeNode has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feMorphology has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feOffset has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/fePointLight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feSpecularLighting has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feSpotLight has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feTile has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/feTurbulence has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/filter has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/foreignObject has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/g has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/image has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/line has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/linearGradient has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/marker has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/marker has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/mask has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/metadata has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/mpath has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/path has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/path has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/pattern has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/polygon has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/polyline has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/radialGradient has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/rect has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/script has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/set has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/stop has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/style has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/svg has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/switch has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/symbol has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/text has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/textPath has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/title has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/tspan has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/use has multiple spec URLs
-https://developer.mozilla.org/docs/Web/SVG/Element/view has multiple spec URLs
-https://developer.mozilla.org/docs/Web/XPath/Axes/self has multiple spec URLs
-https://developer.mozilla.org/docs/Web/XPath/Axes/self has multiple spec URLs
-https://developer.mozilla.org/docs/Web/XPath/Axes/self has multiple spec URLs
+https://developer.mozilla.org/docs/Web/API/AudioNode/connect
+https://developer.mozilla.org/docs/Web/API/CSS
+https://developer.mozilla.org/docs/Web/API/CSS
+https://developer.mozilla.org/docs/Web/API/CSSMediaRule
+https://developer.mozilla.org/docs/Web/API/CSSRule
+https://developer.mozilla.org/docs/Web/API/CSSRule
+https://developer.mozilla.org/docs/Web/API/CSSRule
+https://developer.mozilla.org/docs/Web/API/CSSRule
+https://developer.mozilla.org/docs/Web/API/DOMHighResTimeStamp
+https://developer.mozilla.org/docs/Web/API/DataTransferItem
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document
+https://developer.mozilla.org/docs/Web/API/Document/origin
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element
+https://developer.mozilla.org/docs/Web/API/Element/ongotpointercapture
+https://developer.mozilla.org/docs/Web/API/Element/onlostpointercapture
+https://developer.mozilla.org/docs/Web/API/Element/releasePointerCapture
+https://developer.mozilla.org/docs/Web/API/Element/setPointerCapture
+https://developer.mozilla.org/docs/Web/API/FontFace/display
+https://developer.mozilla.org/docs/Web/API/Gamepad
+https://developer.mozilla.org/docs/Web/API/Gamepad
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointercancel
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerdown
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerenter
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerleave
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointermove
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerout
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerover
+https://developer.mozilla.org/docs/Web/API/GlobalEventHandlers/onpointerup
+https://developer.mozilla.org/docs/Web/API/HTMLAnchorElement
+https://developer.mozilla.org/docs/Web/API/HTMLAreaElement
+https://developer.mozilla.org/docs/Web/API/HTMLCanvasElement
+https://developer.mozilla.org/docs/Web/API/HTMLElement
+https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement
+https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement
+https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement
+https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement/allowPaymentRequest
+https://developer.mozilla.org/docs/Web/API/HTMLIFrameElement/referrerPolicy
+https://developer.mozilla.org/docs/Web/API/HTMLImageElement
+https://developer.mozilla.org/docs/Web/API/HTMLImageElement
+https://developer.mozilla.org/docs/Web/API/HTMLMediaElement
+https://developer.mozilla.org/docs/Web/API/HTMLMediaElement
+https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/seekable
+https://developer.mozilla.org/docs/Web/API/HTMLSourceElement
+https://developer.mozilla.org/docs/Web/API/HTMLVideoElement
+https://developer.mozilla.org/docs/Web/API/History
+https://developer.mozilla.org/docs/Web/API/IDBCursor
+https://developer.mozilla.org/docs/Web/API/IDBCursor/direction
+https://developer.mozilla.org/docs/Web/API/IDBCursor/key
+https://developer.mozilla.org/docs/Web/API/IDBCursor/primaryKey
+https://developer.mozilla.org/docs/Web/API/IDBCursor/source
+https://developer.mozilla.org/docs/Web/API/IDBCursor/advance
+https://developer.mozilla.org/docs/Web/API/IDBCursor/continue
+https://developer.mozilla.org/docs/Web/API/IDBCursor/delete
+https://developer.mozilla.org/docs/Web/API/IDBCursor/update
+https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue
+https://developer.mozilla.org/docs/Web/API/IDBCursorWithValue/value
+https://developer.mozilla.org/docs/Web/API/IDBDatabase
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/name
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/objectStoreNames
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/onabort
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/onerror
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/onversionchange
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/version
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/close
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/createObjectStore
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/deleteObjectStore
+https://developer.mozilla.org/docs/Web/API/IDBDatabase/transaction
+https://developer.mozilla.org/docs/Web/API/IDBFactory
+https://developer.mozilla.org/docs/Web/API/IDBFactory/cmp
+https://developer.mozilla.org/docs/Web/API/IDBFactory/deleteDatabase
+https://developer.mozilla.org/docs/Web/API/IDBFactory/open
+https://developer.mozilla.org/docs/Web/API/IDBIndex
+https://developer.mozilla.org/docs/Web/API/IDBIndex/keyPath
+https://developer.mozilla.org/docs/Web/API/IDBIndex/multiEntry
+https://developer.mozilla.org/docs/Web/API/IDBIndex/name
+https://developer.mozilla.org/docs/Web/API/IDBIndex/objectStore
+https://developer.mozilla.org/docs/Web/API/IDBIndex/unique
+https://developer.mozilla.org/docs/Web/API/IDBIndex/count
+https://developer.mozilla.org/docs/Web/API/IDBIndex/getAllKeys
+https://developer.mozilla.org/docs/Web/API/IDBIndex/getKey
+https://developer.mozilla.org/docs/Web/API/IDBIndex/openCursor
+https://developer.mozilla.org/docs/Web/API/IDBIndex/openKeyCursor
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lower
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerOpen
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upper
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperOpen
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/bound
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/includes
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/lowerBound
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/only
+https://developer.mozilla.org/docs/Web/API/IDBKeyRange/upperBound
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/autoIncrement
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/indexNames
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/keyPath
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/name
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/transaction
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/add
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/clear
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/count
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/createIndex
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/delete
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/deleteIndex
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/get
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/index
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/openCursor
+https://developer.mozilla.org/docs/Web/API/IDBObjectStore/put
+https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest
+https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/onblocked
+https://developer.mozilla.org/docs/Web/API/IDBOpenDBRequest/onupgradeneeded
+https://developer.mozilla.org/docs/Web/API/IDBRequest
+https://developer.mozilla.org/docs/Web/API/IDBRequest/error
+https://developer.mozilla.org/docs/Web/API/IDBRequest/onerror
+https://developer.mozilla.org/docs/Web/API/IDBRequest/onsuccess
+https://developer.mozilla.org/docs/Web/API/IDBRequest/readyState
+https://developer.mozilla.org/docs/Web/API/IDBRequest/result
+https://developer.mozilla.org/docs/Web/API/IDBRequest/source
+https://developer.mozilla.org/docs/Web/API/IDBRequest/transaction
+https://developer.mozilla.org/docs/Web/API/IDBTransaction
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/db
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/error
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/mode
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/ObjectStoreNames
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/onabort
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/oncomplete
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/onerror
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/abort
+https://developer.mozilla.org/docs/Web/API/IDBTransaction/objectStore
+https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent
+https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/newVersion
+https://developer.mozilla.org/docs/Web/API/IDBVersionChangeEvent/oldVersion
+https://developer.mozilla.org/docs/Web/API/MediaStreamTrack
+https://developer.mozilla.org/docs/Web/API/MediaStreamTrack/applyConstraints
+https://developer.mozilla.org/docs/Web/API/MediaTrackConstraints
+https://developer.mozilla.org/docs/Web/API/MouseEvent
+https://developer.mozilla.org/docs/Web/API/MouseEvent
+https://developer.mozilla.org/docs/Web/API/MouseEvent/pageX
+https://developer.mozilla.org/docs/Web/API/MouseEvent/pageY
+https://developer.mozilla.org/docs/Web/API/NodeList/forEach
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance
+https://developer.mozilla.org/docs/Web/API/Performance/clearMarks
+https://developer.mozilla.org/docs/Web/API/Performance/clearMeasures
+https://developer.mozilla.org/docs/Web/API/Performance/getEntries
+https://developer.mozilla.org/docs/Web/API/Performance/getEntriesByName
+https://developer.mozilla.org/docs/Web/API/Performance/getEntriesByType
+https://developer.mozilla.org/docs/Web/API/Performance/mark
+https://developer.mozilla.org/docs/Web/API/Performance/measure
+https://developer.mozilla.org/docs/Web/API/Performance/now
+https://developer.mozilla.org/docs/Web/API/PerformanceEntry
+https://developer.mozilla.org/docs/Web/API/PerformanceEntry/duration
+https://developer.mozilla.org/docs/Web/API/PerformanceEntry/entryType
+https://developer.mozilla.org/docs/Web/API/PerformanceEntry/name
+https://developer.mozilla.org/docs/Web/API/PerformanceEntry/startTime
+https://developer.mozilla.org/docs/Web/API/PerformanceMark
+https://developer.mozilla.org/docs/Web/API/PerformanceMeasure
+https://developer.mozilla.org/docs/Web/API/PointerEvent
+https://developer.mozilla.org/docs/Web/API/PointerEvent/PointerEvent
+https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerId
+https://developer.mozilla.org/docs/Web/API/PointerEvent/width
+https://developer.mozilla.org/docs/Web/API/PointerEvent/height
+https://developer.mozilla.org/docs/Web/API/PointerEvent/pressure
+https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltX
+https://developer.mozilla.org/docs/Web/API/PointerEvent/tiltY
+https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType
+https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType
+https://developer.mozilla.org/docs/Web/API/PointerEvent/isPrimary
+https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/addIceCandidate
+https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/setLocalDescription
+https://developer.mozilla.org/docs/Web/API/RTCPeerConnection/setRemoteDescription
+https://developer.mozilla.org/docs/Web/API/Range
+https://developer.mozilla.org/docs/Web/API/Range
+https://developer.mozilla.org/docs/Web/API/SVGAElement
+https://developer.mozilla.org/docs/Web/API/SVGAngle
+https://developer.mozilla.org/docs/Web/API/SVGAnimateElement
+https://developer.mozilla.org/docs/Web/API/SVGAnimateMotionElement
+https://developer.mozilla.org/docs/Web/API/SVGAnimateTransformElement
+https://developer.mozilla.org/docs/Web/API/SVGAnimatedString
+https://developer.mozilla.org/docs/Web/API/SVGAnimatedString/animVal
+https://developer.mozilla.org/docs/Web/API/SVGAnimatedString/baseVal
+https://developer.mozilla.org/docs/Web/API/SVGAnimationElement
+https://developer.mozilla.org/docs/Web/API/SVGAnimationElement/targetElement
+https://developer.mozilla.org/docs/Web/API/SVGCircleElement
+https://developer.mozilla.org/docs/Web/API/SVGClipPathElement
+https://developer.mozilla.org/docs/Web/API/SVGComponentTransferFunctionElement
+https://developer.mozilla.org/docs/Web/API/SVGDefsElement
+https://developer.mozilla.org/docs/Web/API/SVGDescElement
+https://developer.mozilla.org/docs/Web/API/SVGElement
+https://developer.mozilla.org/docs/Web/API/SVGEllipseElement
+https://developer.mozilla.org/docs/Web/API/SVGFEBlendElement
+https://developer.mozilla.org/docs/Web/API/SVGFEColorMatrixElement
+https://developer.mozilla.org/docs/Web/API/SVGFEComponentTransferElement
+https://developer.mozilla.org/docs/Web/API/SVGFECompositeElement
+https://developer.mozilla.org/docs/Web/API/SVGFEConvolveMatrixElement
+https://developer.mozilla.org/docs/Web/API/SVGFEDiffuseLightingElement
+https://developer.mozilla.org/docs/Web/API/SVGFEDisplacementMapElement
+https://developer.mozilla.org/docs/Web/API/SVGFEDistantLightElement
+https://developer.mozilla.org/docs/Web/API/SVGFEFloodElement
+https://developer.mozilla.org/docs/Web/API/SVGFEFuncAElement
+https://developer.mozilla.org/docs/Web/API/SVGFEFuncBElement
+https://developer.mozilla.org/docs/Web/API/SVGFEFuncGElement
+https://developer.mozilla.org/docs/Web/API/SVGFEFuncRElement
+https://developer.mozilla.org/docs/Web/API/SVGFEGaussianBlurElement
+https://developer.mozilla.org/docs/Web/API/SVGFEImageElement
+https://developer.mozilla.org/docs/Web/API/SVGFEMergeElement
+https://developer.mozilla.org/docs/Web/API/SVGFEMergeNodeElement
+https://developer.mozilla.org/docs/Web/API/SVGFEMorphologyElement
+https://developer.mozilla.org/docs/Web/API/SVGFEOffsetElement
+https://developer.mozilla.org/docs/Web/API/SVGFEPointLightElement
+https://developer.mozilla.org/docs/Web/API/SVGFESpecularLightingElement
+https://developer.mozilla.org/docs/Web/API/SVGFESpotLightElement
+https://developer.mozilla.org/docs/Web/API/SVGFETileElement
+https://developer.mozilla.org/docs/Web/API/SVGFETurbulenceElement
+https://developer.mozilla.org/docs/Web/API/SVGFilterElement
+https://developer.mozilla.org/docs/Web/API/SVGFilterPrimitiveStandardAttributes
+https://developer.mozilla.org/docs/Web/API/SVGForeignObjectElement
+https://developer.mozilla.org/docs/Web/API/SVGGElement
+https://developer.mozilla.org/docs/Web/API/SVGGradientElement
+https://developer.mozilla.org/docs/Web/API/SVGImageElement
+https://developer.mozilla.org/docs/Web/API/SVGLineElement
+https://developer.mozilla.org/docs/Web/API/SVGLinearGradientElement
+https://developer.mozilla.org/docs/Web/API/SVGMPathElement
+https://developer.mozilla.org/docs/Web/API/SVGMaskElement
+https://developer.mozilla.org/docs/Web/API/SVGMetadataElement
+https://developer.mozilla.org/docs/Web/API/SVGNumber
+https://developer.mozilla.org/docs/Web/API/SVGPathElement
+https://developer.mozilla.org/docs/Web/API/SVGPatternElement
+https://developer.mozilla.org/docs/Web/API/SVGPolygonElement
+https://developer.mozilla.org/docs/Web/API/SVGPolylineElement
+https://developer.mozilla.org/docs/Web/API/SVGRadialGradientElement
+https://developer.mozilla.org/docs/Web/API/SVGRect
+https://developer.mozilla.org/docs/Web/API/SVGRectElement
+https://developer.mozilla.org/docs/Web/API/SVGSVGElement
+https://developer.mozilla.org/docs/Web/API/SVGScriptElement
+https://developer.mozilla.org/docs/Web/API/SVGSetElement
+https://developer.mozilla.org/docs/Web/API/SVGStopElement
+https://developer.mozilla.org/docs/Web/API/SVGStyleElement
+https://developer.mozilla.org/docs/Web/API/SVGSwitchElement
+https://developer.mozilla.org/docs/Web/API/SVGSymbolElement
+https://developer.mozilla.org/docs/Web/API/SVGTSpanElement
+https://developer.mozilla.org/docs/Web/API/SVGTests
+https://developer.mozilla.org/docs/Web/API/SVGTextContentElement
+https://developer.mozilla.org/docs/Web/API/SVGTextElement
+https://developer.mozilla.org/docs/Web/API/SVGTextPathElement
+https://developer.mozilla.org/docs/Web/API/SVGTextPositioningElement
+https://developer.mozilla.org/docs/Web/API/SVGTitleElement
+https://developer.mozilla.org/docs/Web/API/SVGURIReference
+https://developer.mozilla.org/docs/Web/API/SVGUnitTypes
+https://developer.mozilla.org/docs/Web/API/SVGUseElement
+https://developer.mozilla.org/docs/Web/API/SVGViewElement
+https://developer.mozilla.org/docs/Web/API/SVGZoomAndPan
+https://developer.mozilla.org/docs/Web/API/Selection
+https://developer.mozilla.org/docs/Web/API/Selection/addRange
+https://developer.mozilla.org/docs/Web/API/Selection/anchorNode
+https://developer.mozilla.org/docs/Web/API/Selection/anchorOffset
+https://developer.mozilla.org/docs/Web/API/Selection/collapse
+https://developer.mozilla.org/docs/Web/API/Selection/collapseToStart
+https://developer.mozilla.org/docs/Web/API/Selection/collapseToEnd
+https://developer.mozilla.org/docs/Web/API/Selection/containsNode
+https://developer.mozilla.org/docs/Web/API/Selection/deleteFromDocument
+https://developer.mozilla.org/docs/Web/API/Selection/removeAllRanges
+https://developer.mozilla.org/docs/Web/API/Selection/extend
+https://developer.mozilla.org/docs/Web/API/Selection/focusNode
+https://developer.mozilla.org/docs/Web/API/Selection/focusOffset
+https://developer.mozilla.org/docs/Web/API/Selection/isCollapsed
+https://developer.mozilla.org/docs/Web/API/Selection/rangeCount
+https://developer.mozilla.org/docs/Web/API/Selection/removeRange
+https://developer.mozilla.org/docs/Web/API/Selection/removeAllRanges
+https://developer.mozilla.org/docs/Web/API/Selection/selectAllChildren
+https://developer.mozilla.org/docs/Web/API/Selection/collapse
+https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/ServiceWorkerRegistration
+https://developer.mozilla.org/docs/Web/API/StaticRange
+https://developer.mozilla.org/docs/Web/API/Touch
+https://developer.mozilla.org/docs/Web/API/Touch/clientX
+https://developer.mozilla.org/docs/Web/API/Touch/clientY
+https://developer.mozilla.org/docs/Web/API/Touch/identifier
+https://developer.mozilla.org/docs/Web/API/Touch/pageX
+https://developer.mozilla.org/docs/Web/API/Touch/pageY
+https://developer.mozilla.org/docs/Web/API/Touch/screenX
+https://developer.mozilla.org/docs/Web/API/Touch/screenY
+https://developer.mozilla.org/docs/Web/API/Touch/target
+https://developer.mozilla.org/docs/Web/API/TouchEvent
+https://developer.mozilla.org/docs/Web/API/TouchEvent/altKey
+https://developer.mozilla.org/docs/Web/API/TouchEvent/changedTouches
+https://developer.mozilla.org/docs/Web/API/TouchEvent/ctrlKey
+https://developer.mozilla.org/docs/Web/API/TouchEvent/metaKey
+https://developer.mozilla.org/docs/Web/API/TouchEvent/shiftKey
+https://developer.mozilla.org/docs/Web/API/TouchEvent/targetTouches
+https://developer.mozilla.org/docs/Web/API/TouchEvent/touches
+https://developer.mozilla.org/docs/Web/API/TouchList
+https://developer.mozilla.org/docs/Web/API/TouchList/length
+https://developer.mozilla.org/docs/Web/API/TouchList/item
+https://developer.mozilla.org/docs/Web/API/URL
+https://developer.mozilla.org/docs/Web/API/URL/createObjectURL
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindBuffer
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindFramebuffer
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/bindTexture
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/checkFramebufferStatus
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getBufferParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getFramebufferAttachmentParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getProgramParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getRenderbufferParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getTexParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getUniform
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/getVertexAttrib
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/isEnabled
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/pixelStorei
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/pixelStorei
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/renderbufferStorage
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texImage2D
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texParameter
+https://developer.mozilla.org/docs/Web/API/WebGLRenderingContext/texSubImage2D
+https://developer.mozilla.org/docs/Web/API/Window/getSelection
+https://developer.mozilla.org/docs/Web/API/Window/open
+https://developer.mozilla.org/docs/Web/API/Window/requestAnimationFrame
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/clearInterval
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/clearTimeout
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/fetch
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/indexedDB
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/setInterval
+https://developer.mozilla.org/docs/Web/API/WindowOrWorkerGlobalScope/setTimeout
+https://developer.mozilla.org/docs/Web/CSS/@font-face/font-style
+https://developer.mozilla.org/docs/Web/CSS/@import
+https://developer.mozilla.org/docs/Web/CSS/@import
+https://developer.mozilla.org/docs/Web/CSS/@media
+https://developer.mozilla.org/docs/Web/CSS/@media
+https://developer.mozilla.org/docs/Web/CSS/@media
+https://developer.mozilla.org/docs/Web/CSS/@media/aspect-ratio
+https://developer.mozilla.org/docs/Web/CSS/@media/color
+https://developer.mozilla.org/docs/Web/CSS/@media/color-index
+https://developer.mozilla.org/docs/Web/CSS/@media/device-width
+https://developer.mozilla.org/docs/Web/CSS/@media/grid
+https://developer.mozilla.org/docs/Web/CSS/@media/height
+https://developer.mozilla.org/docs/Web/CSS/@media/monochrome
+https://developer.mozilla.org/docs/Web/CSS/@media/orientation
+https://developer.mozilla.org/docs/Web/CSS/@media/scan
+https://developer.mozilla.org/docs/Web/CSS/@media/width
+https://developer.mozilla.org/docs/Web/CSS/@page
+https://developer.mozilla.org/docs/Web/CSS/@page
+https://developer.mozilla.org/docs/Web/CSS/@viewport
+https://developer.mozilla.org/docs/Web/CSS/align-content
+https://developer.mozilla.org/docs/Web/CSS/align-content
+https://developer.mozilla.org/docs/Web/CSS/align-items
+https://developer.mozilla.org/docs/Web/CSS/align-items
+https://developer.mozilla.org/docs/Web/CSS/align-self
+https://developer.mozilla.org/docs/Web/CSS/align-self
+https://developer.mozilla.org/docs/Web/CSS/all
+https://developer.mozilla.org/docs/Web/CSS/background-attachment
+https://developer.mozilla.org/docs/Web/CSS/background-clip
+https://developer.mozilla.org/docs/Web/CSS/background-color
+https://developer.mozilla.org/docs/Web/CSS/background-image
+https://developer.mozilla.org/docs/Web/CSS/background-position
+https://developer.mozilla.org/docs/Web/CSS/background-repeat
+https://developer.mozilla.org/docs/Web/CSS/background
+https://developer.mozilla.org/docs/Web/CSS/border-bottom-color
+https://developer.mozilla.org/docs/Web/CSS/border-bottom-style
+https://developer.mozilla.org/docs/Web/CSS/border-bottom-width
+https://developer.mozilla.org/docs/Web/CSS/border-bottom
+https://developer.mozilla.org/docs/Web/CSS/border-color
+https://developer.mozilla.org/docs/Web/CSS/border-left-color
+https://developer.mozilla.org/docs/Web/CSS/border-left-style
+https://developer.mozilla.org/docs/Web/CSS/border-left-width
+https://developer.mozilla.org/docs/Web/CSS/border-left
+https://developer.mozilla.org/docs/Web/CSS/border-right-color
+https://developer.mozilla.org/docs/Web/CSS/border-right-style
+https://developer.mozilla.org/docs/Web/CSS/border-right-width
+https://developer.mozilla.org/docs/Web/CSS/border-right
+https://developer.mozilla.org/docs/Web/CSS/border-top-color
+https://developer.mozilla.org/docs/Web/CSS/border-top-style
+https://developer.mozilla.org/docs/Web/CSS/border-top-width
+https://developer.mozilla.org/docs/Web/CSS/border-top
+https://developer.mozilla.org/docs/Web/CSS/border-width
+https://developer.mozilla.org/docs/Web/CSS/border
+https://developer.mozilla.org/docs/Web/CSS/bottom
+https://developer.mozilla.org/docs/Web/CSS/bottom
+https://developer.mozilla.org/docs/Web/CSS/break-after
+https://developer.mozilla.org/docs/Web/CSS/break-after
+https://developer.mozilla.org/docs/Web/CSS/break-before
+https://developer.mozilla.org/docs/Web/CSS/break-before
+https://developer.mozilla.org/docs/Web/CSS/break-inside
+https://developer.mozilla.org/docs/Web/CSS/break-inside
+https://developer.mozilla.org/docs/Web/CSS/caption-side
+https://developer.mozilla.org/docs/Web/CSS/clear
+https://developer.mozilla.org/docs/Web/CSS/clip-path
+https://developer.mozilla.org/docs/Web/CSS/color
+https://developer.mozilla.org/docs/Web/CSS/color
+https://developer.mozilla.org/docs/Web/CSS/color
+https://developer.mozilla.org/docs/Web/CSS/color_value#Color_keywords
+https://developer.mozilla.org/docs/Web/CSS/color_value#Color_keywords
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgb()
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgb()
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgb()
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgb()
+https://developer.mozilla.org/docs/Web/CSS/color_value#hsl()
+https://developer.mozilla.org/docs/Web/CSS/color_value#hsl()
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgba()
+https://developer.mozilla.org/docs/Web/CSS/color_value#rgba()
+https://developer.mozilla.org/docs/Web/CSS/color_value#currentColor
+https://developer.mozilla.org/docs/Web/CSS/color_value#currentColor
+https://developer.mozilla.org/docs/Web/CSS/color_value#transparent
+https://developer.mozilla.org/docs/Web/CSS/color_value#transparent
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-gap
+https://developer.mozilla.org/docs/Web/CSS/column-width
+https://developer.mozilla.org/docs/Web/CSS/content
+https://developer.mozilla.org/docs/Web/CSS/url
+https://developer.mozilla.org/docs/Web/CSS/counter-increment
+https://developer.mozilla.org/docs/Web/CSS/counter-reset
+https://developer.mozilla.org/docs/Web/CSS/cursor
+https://developer.mozilla.org/docs/Web/CSS/direction
+https://developer.mozilla.org/docs/Web/CSS/display
+https://developer.mozilla.org/docs/Web/CSS/display
+https://developer.mozilla.org/docs/Web/CSS/display
+https://developer.mozilla.org/docs/Web/CSS/display
+https://developer.mozilla.org/docs/Web/CSS/float
+https://developer.mozilla.org/docs/Web/CSS/float
+https://developer.mozilla.org/docs/Web/CSS/font-family
+https://developer.mozilla.org/docs/Web/CSS/font-family
+https://developer.mozilla.org/docs/Web/CSS/font-size
+https://developer.mozilla.org/docs/Web/CSS/font-size
+https://developer.mozilla.org/docs/Web/CSS/font-stretch
+https://developer.mozilla.org/docs/Web/CSS/font-style
+https://developer.mozilla.org/docs/Web/CSS/font-style
+https://developer.mozilla.org/docs/Web/CSS/font-weight
+https://developer.mozilla.org/docs/Web/CSS/font-weight
+https://developer.mozilla.org/docs/Web/CSS/font-weight
+https://developer.mozilla.org/docs/Web/CSS/font
+https://developer.mozilla.org/docs/Web/CSS/fit-content
+https://developer.mozilla.org/docs/Web/CSS/fit-content
+https://developer.mozilla.org/docs/Web/CSS/height
+https://developer.mozilla.org/docs/Web/CSS/height
+https://developer.mozilla.org/docs/Web/CSS/height
+https://developer.mozilla.org/docs/Web/CSS/image-orientation
+https://developer.mozilla.org/docs/Web/CSS/justify-content
+https://developer.mozilla.org/docs/Web/CSS/justify-content
+https://developer.mozilla.org/docs/Web/CSS/left
+https://developer.mozilla.org/docs/Web/CSS/left
+https://developer.mozilla.org/docs/Web/CSS/letter-spacing
+https://developer.mozilla.org/docs/Web/CSS/letter-spacing
+https://developer.mozilla.org/docs/Web/CSS/letter-spacing
+https://developer.mozilla.org/docs/Web/CSS/line-height
+https://developer.mozilla.org/docs/Web/CSS/list-style-image
+https://developer.mozilla.org/docs/Web/CSS/list-style-position
+https://developer.mozilla.org/docs/Web/CSS/list-style-type
+https://developer.mozilla.org/docs/Web/CSS/list-style-type
+https://developer.mozilla.org/docs/Web/CSS/list-style
+https://developer.mozilla.org/docs/Web/CSS/margin-bottom
+https://developer.mozilla.org/docs/Web/CSS/margin-bottom
+https://developer.mozilla.org/docs/Web/CSS/margin-left
+https://developer.mozilla.org/docs/Web/CSS/margin-left
+https://developer.mozilla.org/docs/Web/CSS/margin-left
+https://developer.mozilla.org/docs/Web/CSS/margin-right
+https://developer.mozilla.org/docs/Web/CSS/margin-right
+https://developer.mozilla.org/docs/Web/CSS/margin-right
+https://developer.mozilla.org/docs/Web/CSS/margin-top
+https://developer.mozilla.org/docs/Web/CSS/margin-top
+https://developer.mozilla.org/docs/Web/CSS/margin
+https://developer.mozilla.org/docs/Web/CSS/margin
+https://developer.mozilla.org/docs/Web/CSS/mask
+https://developer.mozilla.org/docs/Web/CSS/max-height
+https://developer.mozilla.org/docs/Web/CSS/max-height
+https://developer.mozilla.org/docs/Web/CSS/max-width
+https://developer.mozilla.org/docs/Web/CSS/max-width
+https://developer.mozilla.org/docs/Web/CSS/min-height
+https://developer.mozilla.org/docs/Web/CSS/min-height
+https://developer.mozilla.org/docs/Web/CSS/min-height
+https://developer.mozilla.org/docs/Web/CSS/min-width
+https://developer.mozilla.org/docs/Web/CSS/min-width
+https://developer.mozilla.org/docs/Web/CSS/min-width
+https://developer.mozilla.org/docs/Web/CSS/object-fit
+https://developer.mozilla.org/docs/Web/CSS/opacity
+https://developer.mozilla.org/docs/Web/CSS/orphans
+https://developer.mozilla.org/docs/Web/CSS/orphans
+https://developer.mozilla.org/docs/Web/CSS/outline-color
+https://developer.mozilla.org/docs/Web/CSS/outline-color
+https://developer.mozilla.org/docs/Web/CSS/outline-offset
+https://developer.mozilla.org/docs/Web/CSS/outline-style
+https://developer.mozilla.org/docs/Web/CSS/outline-width
+https://developer.mozilla.org/docs/Web/CSS/outline-width
+https://developer.mozilla.org/docs/Web/CSS/outline
+https://developer.mozilla.org/docs/Web/CSS/overflow
+https://developer.mozilla.org/docs/Web/CSS/overflow
+https://developer.mozilla.org/docs/Web/CSS/padding-bottom
+https://developer.mozilla.org/docs/Web/CSS/padding-bottom
+https://developer.mozilla.org/docs/Web/CSS/padding-left
+https://developer.mozilla.org/docs/Web/CSS/padding-left
+https://developer.mozilla.org/docs/Web/CSS/padding-right
+https://developer.mozilla.org/docs/Web/CSS/padding-right
+https://developer.mozilla.org/docs/Web/CSS/padding-top
+https://developer.mozilla.org/docs/Web/CSS/padding-top
+https://developer.mozilla.org/docs/Web/CSS/padding
+https://developer.mozilla.org/docs/Web/CSS/padding
+https://developer.mozilla.org/docs/Web/CSS/page-break-after
+https://developer.mozilla.org/docs/Web/CSS/page-break-after
+https://developer.mozilla.org/docs/Web/CSS/page-break-before
+https://developer.mozilla.org/docs/Web/CSS/page-break-before
+https://developer.mozilla.org/docs/Web/CSS/page-break-inside
+https://developer.mozilla.org/docs/Web/CSS/pointer-events
+https://developer.mozilla.org/docs/Web/CSS/position
+https://developer.mozilla.org/docs/Web/CSS/quotes
+https://developer.mozilla.org/docs/Web/CSS/resize
+https://developer.mozilla.org/docs/Web/CSS/right
+https://developer.mozilla.org/docs/Web/CSS/right
+https://developer.mozilla.org/docs/Web/CSS/image
+https://developer.mozilla.org/docs/Web/CSS/length
+https://developer.mozilla.org/docs/Web/CSS/length
+https://developer.mozilla.org/docs/Web/CSS/text-align
+https://developer.mozilla.org/docs/Web/CSS/text-align
+https://developer.mozilla.org/docs/Web/CSS/text-align
+https://developer.mozilla.org/docs/Web/CSS/text-combine-upright
+https://developer.mozilla.org/docs/Web/CSS/text-decoration
+https://developer.mozilla.org/docs/Web/CSS/text-indent
+https://developer.mozilla.org/docs/Web/CSS/text-indent
+https://developer.mozilla.org/docs/Web/CSS/text-overflow
+https://developer.mozilla.org/docs/Web/CSS/text-rendering
+https://developer.mozilla.org/docs/Web/CSS/text-shadow
+https://developer.mozilla.org/docs/Web/CSS/text-transform
+https://developer.mozilla.org/docs/Web/CSS/top
+https://developer.mozilla.org/docs/Web/CSS/top
+https://developer.mozilla.org/docs/Web/CSS/touch-action
+https://developer.mozilla.org/docs/Web/CSS/touch-action
+https://developer.mozilla.org/docs/Web/CSS/transform
+https://developer.mozilla.org/docs/Web/CSS/unicode-bidi
+https://developer.mozilla.org/docs/Web/CSS/vertical-align
+https://developer.mozilla.org/docs/Web/CSS/visibility
+https://developer.mozilla.org/docs/Web/CSS/visibility
+https://developer.mozilla.org/docs/Web/CSS/visibility
+https://developer.mozilla.org/docs/Web/CSS/white-space
+https://developer.mozilla.org/docs/Web/CSS/widows
+https://developer.mozilla.org/docs/Web/CSS/widows
+https://developer.mozilla.org/docs/Web/CSS/width
+https://developer.mozilla.org/docs/Web/CSS/width
+https://developer.mozilla.org/docs/Web/CSS/width
+https://developer.mozilla.org/docs/Web/CSS/word-spacing
+https://developer.mozilla.org/docs/Web/CSS/word-spacing
+https://developer.mozilla.org/docs/Web/CSS/writing-mode
+https://developer.mozilla.org/docs/Web/CSS/z-index
+https://developer.mozilla.org/docs/Web/CSS/:active
+https://developer.mozilla.org/docs/Web/CSS/:active
+https://developer.mozilla.org/docs/Web/CSS/:active
+https://developer.mozilla.org/docs/Web/CSS/Adjacent_sibling_selectors
+https://developer.mozilla.org/docs/Web/CSS/Adjacent_sibling_selectors
+https://developer.mozilla.org/docs/Web/CSS/::after
+https://developer.mozilla.org/docs/Web/CSS/::after
+https://developer.mozilla.org/docs/Web/CSS/::after
+https://developer.mozilla.org/docs/Web/CSS/Attribute_selectors
+https://developer.mozilla.org/docs/Web/CSS/Attribute_selectors
+https://developer.mozilla.org/docs/Web/CSS/::before
+https://developer.mozilla.org/docs/Web/CSS/::before
+https://developer.mozilla.org/docs/Web/CSS/::before
+https://developer.mozilla.org/docs/Web/CSS/:checked
+https://developer.mozilla.org/docs/Web/CSS/:checked
+https://developer.mozilla.org/docs/Web/CSS/:checked
+https://developer.mozilla.org/docs/Web/CSS/Child_selectors
+https://developer.mozilla.org/docs/Web/CSS/Child_selectors
+https://developer.mozilla.org/docs/Web/CSS/Class_selectors
+https://developer.mozilla.org/docs/Web/CSS/Class_selectors
+https://developer.mozilla.org/docs/Web/CSS/:default
+https://developer.mozilla.org/docs/Web/CSS/:default
+https://developer.mozilla.org/docs/Web/CSS/Descendant_selectors
+https://developer.mozilla.org/docs/Web/CSS/:dir
+https://developer.mozilla.org/docs/Web/CSS/:disabled
+https://developer.mozilla.org/docs/Web/CSS/:disabled
+https://developer.mozilla.org/docs/Web/CSS/:disabled
+https://developer.mozilla.org/docs/Web/CSS/:empty
+https://developer.mozilla.org/docs/Web/CSS/:enabled
+https://developer.mozilla.org/docs/Web/CSS/:enabled
+https://developer.mozilla.org/docs/Web/CSS/:enabled
+https://developer.mozilla.org/docs/Web/CSS/:first-child
+https://developer.mozilla.org/docs/Web/CSS/:first-child
+https://developer.mozilla.org/docs/Web/CSS/::first-letter
+https://developer.mozilla.org/docs/Web/CSS/::first-letter
+https://developer.mozilla.org/docs/Web/CSS/::first-letter
+https://developer.mozilla.org/docs/Web/CSS/::first-line
+https://developer.mozilla.org/docs/Web/CSS/::first-line
+https://developer.mozilla.org/docs/Web/CSS/::first-line
+https://developer.mozilla.org/docs/Web/CSS/:first-of-type
+https://developer.mozilla.org/docs/Web/CSS/:first
+https://developer.mozilla.org/docs/Web/CSS/:focus
+https://developer.mozilla.org/docs/Web/CSS/:focus
+https://developer.mozilla.org/docs/Web/CSS/:focus
+https://developer.mozilla.org/docs/Web/CSS/General_sibling_selectors
+https://developer.mozilla.org/docs/Web/CSS/:hover
+https://developer.mozilla.org/docs/Web/CSS/:hover
+https://developer.mozilla.org/docs/Web/CSS/:hover
+https://developer.mozilla.org/docs/Web/CSS/ID_selectors
+https://developer.mozilla.org/docs/Web/CSS/ID_selectors
+https://developer.mozilla.org/docs/Web/CSS/:in-range
+https://developer.mozilla.org/docs/Web/CSS/:indeterminate
+https://developer.mozilla.org/docs/Web/CSS/:indeterminate
+https://developer.mozilla.org/docs/Web/CSS/:invalid
+https://developer.mozilla.org/docs/Web/CSS/:lang
+https://developer.mozilla.org/docs/Web/CSS/:lang
+https://developer.mozilla.org/docs/Web/CSS/:last-child
+https://developer.mozilla.org/docs/Web/CSS/:last-of-type
+https://developer.mozilla.org/docs/Web/CSS/:left
+https://developer.mozilla.org/docs/Web/CSS/:link
+https://developer.mozilla.org/docs/Web/CSS/:link
+https://developer.mozilla.org/docs/Web/CSS/:link
+https://developer.mozilla.org/docs/Web/CSS/::marker
+https://developer.mozilla.org/docs/Web/CSS/:not
+https://developer.mozilla.org/docs/Web/CSS/:nth-child
+https://developer.mozilla.org/docs/Web/CSS/:nth-last-child
+https://developer.mozilla.org/docs/Web/CSS/:nth-last-of-type
+https://developer.mozilla.org/docs/Web/CSS/:nth-of-type
+https://developer.mozilla.org/docs/Web/CSS/:only-child
+https://developer.mozilla.org/docs/Web/CSS/:only-of-type
+https://developer.mozilla.org/docs/Web/CSS/:optional
+https://developer.mozilla.org/docs/Web/CSS/:optional
+https://developer.mozilla.org/docs/Web/CSS/:out-of-range
+https://developer.mozilla.org/docs/Web/CSS/:read-only
+https://developer.mozilla.org/docs/Web/CSS/:read-write
+https://developer.mozilla.org/docs/Web/CSS/:required
+https://developer.mozilla.org/docs/Web/CSS/:required
+https://developer.mozilla.org/docs/Web/CSS/:right
+https://developer.mozilla.org/docs/Web/CSS/:root
+https://developer.mozilla.org/docs/Web/CSS/:target
+https://developer.mozilla.org/docs/Web/CSS/:target
+https://developer.mozilla.org/docs/Web/CSS/Type_selectors
+https://developer.mozilla.org/docs/Web/CSS/Type_selectors
+https://developer.mozilla.org/docs/Web/CSS/Universal_selectors
+https://developer.mozilla.org/docs/Web/CSS/Universal_selectors
+https://developer.mozilla.org/docs/Web/CSS/:valid
+https://developer.mozilla.org/docs/Web/CSS/:visited
+https://developer.mozilla.org/docs/Web/CSS/:visited
+https://developer.mozilla.org/docs/Web/CSS/:visited
+https://developer.mozilla.org/docs/Web/CSS/attr
+https://developer.mozilla.org/docs/Web/CSS/inherit
+https://developer.mozilla.org/docs/Web/CSS/inherit
+https://developer.mozilla.org/docs/Web/CSS/initial
+https://developer.mozilla.org/docs/Web/CSS/unset
+https://developer.mozilla.org/docs/Web/CSS/image
+https://developer.mozilla.org/docs/Web/CSS/integer
+https://developer.mozilla.org/docs/Web/CSS/length
+https://developer.mozilla.org/docs/Web/CSS/length
+https://developer.mozilla.org/docs/Web/CSS/number
+https://developer.mozilla.org/docs/Web/CSS/percentage
+https://developer.mozilla.org/docs/Web/CSS/position_value
+https://developer.mozilla.org/docs/Web/CSS/position_value
+https://developer.mozilla.org/docs/Web/CSS/resolution
+https://developer.mozilla.org/docs/Web/CSS/resolution
+https://developer.mozilla.org/docs/Web/CSS/string
+https://developer.mozilla.org/docs/Web/CSS/time
+https://developer.mozilla.org/docs/Web/CSS/single-transition-timing-function
+https://developer.mozilla.org/docs/Web/CSS/url
+https://developer.mozilla.org/docs/Web/HTML/Element/a
+https://developer.mozilla.org/docs/Web/HTML/Element/area
+https://developer.mozilla.org/docs/Web/HTML/Element/iframe
+https://developer.mozilla.org/docs/Web/HTML/Element/iframe
+https://developer.mozilla.org/docs/Web/HTML/Element/img
+https://developer.mozilla.org/docs/Web/HTML/Element/link
+https://developer.mozilla.org/docs/Web/HTML/Element/link
+https://developer.mozilla.org/docs/Web/HTML/Element/meta
+https://developer.mozilla.org/docs/Web/HTML/Element/script
+https://developer.mozilla.org/docs/Web/HTML/Element/slot
+https://developer.mozilla.org/docs/Web/HTML/Global_attributes/contenteditable
+https://developer.mozilla.org/docs/Web/HTML/Global_attributes/hidden
+https://developer.mozilla.org/docs/Web/HTML/Global_attributes/slot
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/base-uri
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/connect-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/default-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/font-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/form-action
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/frame-ancestors
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/frame-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/img-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/media-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/object-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/plugin-types
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/sandbox
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/script-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Security-Policy/style-src
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Type
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Keep-Alive
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Origin
+https://developer.mozilla.org/docs/Web/HTTP/Headers/Trailer
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/toLocaleString
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/toLocaleLowerCase
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/toLocaleUpperCase
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/CompileError
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/LinkError
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/WebAssembly/RuntimeError
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Functions/arguments/@@iterator
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_array_literals
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_function_calls
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/Spread_syntax#Spread_in_object_literals
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/default
+https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/default
+https://developer.mozilla.org/docs/Web/MathML/Element/maction
+https://developer.mozilla.org/docs/Web/MathML/Element/math
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-dir
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-display
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-href
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-mathbackground
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-mathcolor
+https://developer.mozilla.org/docs/Web/MathML/Element/math#attr-overflow
+https://developer.mozilla.org/docs/Web/MathML/Element/menclose
+https://developer.mozilla.org/docs/Web/MathML/Element/merror
+https://developer.mozilla.org/docs/Web/MathML/Element/mfenced
+https://developer.mozilla.org/docs/Web/MathML/Element/mfrac
+https://developer.mozilla.org/docs/Web/MathML/Element/mglyph
+https://developer.mozilla.org/docs/Web/MathML/Element/mi
+https://developer.mozilla.org/docs/Web/MathML/Element/mlabeledtr
+https://developer.mozilla.org/docs/Web/MathML/Element/mmultiscripts
+https://developer.mozilla.org/docs/Web/MathML/Element/mn
+https://developer.mozilla.org/docs/Web/MathML/Element/mo
+https://developer.mozilla.org/docs/Web/MathML/Element/mover
+https://developer.mozilla.org/docs/Web/MathML/Element/mpadded
+https://developer.mozilla.org/docs/Web/MathML/Element/mphantom
+https://developer.mozilla.org/docs/Web/MathML/Element/mroot
+https://developer.mozilla.org/docs/Web/MathML/Element/mrow
+https://developer.mozilla.org/docs/Web/MathML/Element/ms
+https://developer.mozilla.org/docs/Web/MathML/Element/mspace
+https://developer.mozilla.org/docs/Web/MathML/Element/msqrt
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-decimalpoint
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-dir
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-displaystyle
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-infixbreakstyle
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptlevel
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptminsize
+https://developer.mozilla.org/docs/Web/MathML/Element/mstyle#attr-scriptsizemultiplier
+https://developer.mozilla.org/docs/Web/MathML/Element/msub
+https://developer.mozilla.org/docs/Web/MathML/Element/msubsup
+https://developer.mozilla.org/docs/Web/MathML/Element/msup
+https://developer.mozilla.org/docs/Web/MathML/Element/mtable
+https://developer.mozilla.org/docs/Web/MathML/Element/mtd
+https://developer.mozilla.org/docs/Web/MathML/Element/mtext
+https://developer.mozilla.org/docs/Web/MathML/Element/mtr
+https://developer.mozilla.org/docs/Web/MathML/Element/munder
+https://developer.mozilla.org/docs/Web/MathML/Element/munderover
+https://developer.mozilla.org/docs/Web/SVG/Attribute/clip
+https://developer.mozilla.org/docs/Web/SVG/Attribute/clip-path
+https://developer.mozilla.org/docs/Web/SVG/Attribute/color-interpolation
+https://developer.mozilla.org/docs/Web/SVG/Attribute/fill
+https://developer.mozilla.org/docs/Web/SVG/Attribute/fill
+https://developer.mozilla.org/docs/Web/SVG/Attribute/fill
+https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-opacity
+https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-rule
+https://developer.mozilla.org/docs/Web/SVG/Attribute/mask
+https://developer.mozilla.org/docs/Web/SVG/Attribute/pointer-events
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-dasharray
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-dashoffset
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linecap
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-linejoin
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-miterlimit
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-opacity
+https://developer.mozilla.org/docs/Web/SVG/Attribute/stroke-width
+https://developer.mozilla.org/docs/Web/SVG/Attribute/transform
+https://developer.mozilla.org/docs/Web/SVG/Attribute/transform
+https://developer.mozilla.org/docs/Web/SVG/Attribute/transform
+https://developer.mozilla.org/docs/Web/SVG/Element/a
+https://developer.mozilla.org/docs/Web/SVG/Element/a
+https://developer.mozilla.org/docs/Web/SVG/Element/animate
+https://developer.mozilla.org/docs/Web/SVG/Element/animateMotion
+https://developer.mozilla.org/docs/Web/SVG/Element/animateTransform
+https://developer.mozilla.org/docs/Web/SVG/Element/circle
+https://developer.mozilla.org/docs/Web/SVG/Element/clipPath
+https://developer.mozilla.org/docs/Web/SVG/Element/defs
+https://developer.mozilla.org/docs/Web/SVG/Element/desc
+https://developer.mozilla.org/docs/Web/SVG/Element/ellipse
+https://developer.mozilla.org/docs/Web/SVG/Element/feBlend
+https://developer.mozilla.org/docs/Web/SVG/Element/feColorMatrix
+https://developer.mozilla.org/docs/Web/SVG/Element/feComponentTransfer
+https://developer.mozilla.org/docs/Web/SVG/Element/feComposite
+https://developer.mozilla.org/docs/Web/SVG/Element/feConvolveMatrix
+https://developer.mozilla.org/docs/Web/SVG/Element/feDiffuseLighting
+https://developer.mozilla.org/docs/Web/SVG/Element/feDisplacementMap
+https://developer.mozilla.org/docs/Web/SVG/Element/feDistantLight
+https://developer.mozilla.org/docs/Web/SVG/Element/feFlood
+https://developer.mozilla.org/docs/Web/SVG/Element/feFuncA
+https://developer.mozilla.org/docs/Web/SVG/Element/feFuncB
+https://developer.mozilla.org/docs/Web/SVG/Element/feFuncG
+https://developer.mozilla.org/docs/Web/SVG/Element/feFuncR
+https://developer.mozilla.org/docs/Web/SVG/Element/feGaussianBlur
+https://developer.mozilla.org/docs/Web/SVG/Element/feImage
+https://developer.mozilla.org/docs/Web/SVG/Element/feMerge
+https://developer.mozilla.org/docs/Web/SVG/Element/feMergeNode
+https://developer.mozilla.org/docs/Web/SVG/Element/feMorphology
+https://developer.mozilla.org/docs/Web/SVG/Element/feOffset
+https://developer.mozilla.org/docs/Web/SVG/Element/fePointLight
+https://developer.mozilla.org/docs/Web/SVG/Element/feSpecularLighting
+https://developer.mozilla.org/docs/Web/SVG/Element/feSpotLight
+https://developer.mozilla.org/docs/Web/SVG/Element/feTile
+https://developer.mozilla.org/docs/Web/SVG/Element/feTurbulence
+https://developer.mozilla.org/docs/Web/SVG/Element/filter
+https://developer.mozilla.org/docs/Web/SVG/Element/foreignObject
+https://developer.mozilla.org/docs/Web/SVG/Element/g
+https://developer.mozilla.org/docs/Web/SVG/Element/image
+https://developer.mozilla.org/docs/Web/SVG/Element/line
+https://developer.mozilla.org/docs/Web/SVG/Element/linearGradient
+https://developer.mozilla.org/docs/Web/SVG/Element/marker
+https://developer.mozilla.org/docs/Web/SVG/Element/marker
+https://developer.mozilla.org/docs/Web/SVG/Element/mask
+https://developer.mozilla.org/docs/Web/SVG/Element/metadata
+https://developer.mozilla.org/docs/Web/SVG/Element/mpath
+https://developer.mozilla.org/docs/Web/SVG/Element/path
+https://developer.mozilla.org/docs/Web/SVG/Element/path
+https://developer.mozilla.org/docs/Web/SVG/Element/pattern
+https://developer.mozilla.org/docs/Web/SVG/Element/polygon
+https://developer.mozilla.org/docs/Web/SVG/Element/polyline
+https://developer.mozilla.org/docs/Web/SVG/Element/radialGradient
+https://developer.mozilla.org/docs/Web/SVG/Element/rect
+https://developer.mozilla.org/docs/Web/SVG/Element/script
+https://developer.mozilla.org/docs/Web/SVG/Element/set
+https://developer.mozilla.org/docs/Web/SVG/Element/stop
+https://developer.mozilla.org/docs/Web/SVG/Element/style
+https://developer.mozilla.org/docs/Web/SVG/Element/svg
+https://developer.mozilla.org/docs/Web/SVG/Element/switch
+https://developer.mozilla.org/docs/Web/SVG/Element/symbol
+https://developer.mozilla.org/docs/Web/SVG/Element/text
+https://developer.mozilla.org/docs/Web/SVG/Element/textPath
+https://developer.mozilla.org/docs/Web/SVG/Element/title
+https://developer.mozilla.org/docs/Web/SVG/Element/tspan
+https://developer.mozilla.org/docs/Web/SVG/Element/use
+https://developer.mozilla.org/docs/Web/SVG/Element/view
+https://developer.mozilla.org/docs/Web/XPath/Axes/self
+https://developer.mozilla.org/docs/Web/XPath/Axes/self
+https://developer.mozilla.org/docs/Web/XPath/Axes/self
