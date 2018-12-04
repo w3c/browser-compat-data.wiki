@@ -19,7 +19,7 @@
 * javascript.builtins.Array.lastIndexOf: https://tc39.github.io/ecma262/#sec-array.prototype.lastindexof
 * javascript.builtins.Array.length: https://tc39.github.io/ecma262/#sec-properties-of-array-instances-length
 * javascript.builtins.Array.map: https://tc39.github.io/ecma262/#sec-array.prototype.map
-* javascript.builtins.Array.observe: <no-spec-url>
+* javascript.builtins.Array.observe: `<no-spec-url>`
 * javascript.builtins.Array.of: https://tc39.github.io/ecma262/#sec-array.of
 * javascript.builtins.Array.pop: https://tc39.github.io/ecma262/#sec-array.prototype.pop
 * javascript.builtins.Array.prototype: https://tc39.github.io/ecma262/#sec-array.prototype
@@ -33,9 +33,9 @@
 * javascript.builtins.Array.sort: https://tc39.github.io/ecma262/#sec-array.prototype.sort
 * javascript.builtins.Array.splice: https://tc39.github.io/ecma262/#sec-array.prototype.splice
 * javascript.builtins.Array.toLocaleString: https://tc39.github.io/ecma262/#sec-array.prototype.tolocalestring, https://tc39.github.io/ecma402/#sup-array.prototype.tolocalestring
-* javascript.builtins.Array.toSource: <no-spec-url>
+* javascript.builtins.Array.toSource: `<no-spec-url>`
 * javascript.builtins.Array.toString: https://tc39.github.io/ecma262/#sec-array.prototype.tostring
-* javascript.builtins.Array.unobserve: <no-spec-url>
+* javascript.builtins.Array.unobserve: `<no-spec-url>`
 * javascript.builtins.Array.unshift: https://tc39.github.io/ecma262/#sec-array.prototype.unshift
 * javascript.builtins.Array.values: https://tc39.github.io/ecma262/#sec-array.prototype.values
 * javascript.builtins.Array.@@iterator: https://tc39.github.io/ecma262/#sec-array.prototype-@@iterator
@@ -65,7 +65,7 @@
 * javascript.builtins.Atomics.xor: https://tc39.github.io/ecma262/#sec-atomics.xor
 * javascript.builtins.Boolean: https://tc39.github.io/ecma262/#sec-boolean-objects
 * javascript.builtins.Boolean.prototype: https://tc39.github.io/ecma262/#sec-boolean.prototype
-* javascript.builtins.Boolean.toSource: <no-spec-url>
+* javascript.builtins.Boolean.toSource: `<no-spec-url>`
 * javascript.builtins.Boolean.toString: https://tc39.github.io/ecma262/#sec-boolean.prototype.tostring
 * javascript.builtins.Boolean.valueOf: https://tc39.github.io/ecma262/#sec-boolean.prototype.valueof
 * javascript.builtins.DataView: https://tc39.github.io/ecma262/#sec-dataview-constructor
@@ -135,40 +135,40 @@
 * javascript.builtins.Date.toISOString: https://tc39.github.io/ecma262/#sec-date.prototype.toisostring
 * javascript.builtins.Date.toJSON: https://tc39.github.io/ecma262/#sec-date.prototype.tojson
 * javascript.builtins.Date.toLocaleDateString: https://tc39.github.io/ecma262/#sec-date.prototype.tolocaledatestring, https://tc39.github.io/ecma402/#sec-Date.prototype.toLocaleDateString
-* javascript.builtins.Date.toLocaleFormat: <no-spec-url>
+* javascript.builtins.Date.toLocaleFormat: `<no-spec-url>`
 * javascript.builtins.Date.toLocaleString: https://tc39.github.io/ecma262/#sec-date.prototype.tolocalestring, https://tc39.github.io/ecma402/#sec-Date.prototype.toLocaleString
 * javascript.builtins.Date.toLocaleTimeString: https://tc39.github.io/ecma262/#sec-date.prototype.tolocalestring, https://tc39.github.io/ecma402/#sec-Date.prototype.toLocaleTimeString
-* javascript.builtins.Date.toSource: <no-spec-url>
+* javascript.builtins.Date.toSource: `<no-spec-url>`
 * javascript.builtins.Date.toString: https://tc39.github.io/ecma262/#sec-date.prototype.tostring
 * javascript.builtins.Date.toTimeString: https://tc39.github.io/ecma262/#sec-date.prototype.totimestring
 * javascript.builtins.Date.toUTCString: https://tc39.github.io/ecma262/#sec-date.prototype.toutcstring
 * javascript.builtins.Date.valueOf: https://tc39.github.io/ecma262/#sec-date.prototype.valueof
 * javascript.builtins.Error: https://tc39.github.io/ecma262/#sec-error-objects
 * javascript.builtins.Error.prototype: https://tc39.github.io/ecma262/#sec-error.prototype
-* javascript.builtins.Error.columnNumber: <no-spec-url>
-* javascript.builtins.Error.fileName: <no-spec-url>
-* javascript.builtins.Error.lineNumber: <no-spec-url>
+* javascript.builtins.Error.columnNumber: `<no-spec-url>`
+* javascript.builtins.Error.fileName: `<no-spec-url>`
+* javascript.builtins.Error.lineNumber: `<no-spec-url>`
 * javascript.builtins.Error.message: https://tc39.github.io/ecma262/#sec-error.prototype.message
 * javascript.builtins.Error.name: https://tc39.github.io/ecma262/#sec-error.prototype.name
-* javascript.builtins.Error.stack: <no-spec-url>
-* javascript.builtins.Error.toSource: <no-spec-url>
+* javascript.builtins.Error.stack: `<no-spec-url>`
+* javascript.builtins.Error.toSource: `<no-spec-url>`
 * javascript.builtins.Error.toString: https://tc39.github.io/ecma262/#sec-error.prototype.tostring
 * javascript.builtins.EvalError: https://tc39.github.io/ecma262/#sec-native-error-types-used-in-this-standard-evalerror
 * javascript.builtins.Float32Array: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.Float64Array: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.Function: https://tc39.github.io/ecma262/#sec-function-objects
 * javascript.builtins.Function.arguments: https://tc39.github.io/ecma262/#sec-arguments-object
-* javascript.builtins.Function.arity: <no-spec-url>
-* javascript.builtins.Function.caller: <no-spec-url>
-* javascript.builtins.Function.displayName: <no-spec-url>
+* javascript.builtins.Function.arity: `<no-spec-url>`
+* javascript.builtins.Function.caller: `<no-spec-url>`
+* javascript.builtins.Function.displayName: `<no-spec-url>`
 * javascript.builtins.Function.length: https://tc39.github.io/ecma262/#sec-function-instances-length
 * javascript.builtins.Function.name: https://tc39.github.io/ecma262/#sec-function-instances-name
 * javascript.builtins.Function.prototype: https://tc39.github.io/ecma262/#sec-function-instances-prototype
 * javascript.builtins.Function.apply: https://tc39.github.io/ecma262/#sec-function.prototype.apply
 * javascript.builtins.Function.bind: https://tc39.github.io/ecma262/#sec-function.prototype.bind
 * javascript.builtins.Function.call: https://tc39.github.io/ecma262/#sec-function.prototype.call
-* javascript.builtins.Function.isGenerator: <no-spec-url>
-* javascript.builtins.Function.toSource: <no-spec-url>
+* javascript.builtins.Function.isGenerator: `<no-spec-url>`
+* javascript.builtins.Function.toSource: `<no-spec-url>`
 * javascript.builtins.Function.toString: https://tc39.github.io/Function-prototype-toString-revision/#sec-introduction, https://tc39.github.io/ecma262/#sec-function.prototype.tostring
 * javascript.builtins.Generator: https://tc39.github.io/ecma262/#sec-generator-objects
 * javascript.builtins.Generator.next: https://tc39.github.io/ecma262/#sec-generator.prototype.next
@@ -179,7 +179,7 @@
 * javascript.builtins.Int16Array: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.Int32Array: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.Int8Array: https://tc39.github.io/ecma262/#table-49
-* javascript.builtins.InternalError: <no-spec-url>
+* javascript.builtins.InternalError: `<no-spec-url>`
 * javascript.builtins.Intl: https://tc39.github.io/ecma402/#intl-object
 * javascript.builtins.Intl.getCanonicalLocales: https://tc39.github.io/ecma402/#sec-intl.getcanonicallocales
 * javascript.builtins.Intl.Collator: https://tc39.github.io/ecma402/#collator-objects
@@ -200,10 +200,10 @@
 * javascript.builtins.Intl.NumberFormat.resolvedOptions: https://tc39.github.io/ecma402/#sec-Intl.NumberFormat.prototype.resolvedOptions
 * javascript.builtins.Intl.NumberFormat.supportedLocalesOf: https://tc39.github.io/ecma402/#sec-Intl.NumberFormat.supportedLocalesOf
 * javascript.builtins.Intl.PluralRules: https://tc39.github.io/ecma402/#pluralrules-objects
-* javascript.builtins.Intl.PluralRules.prototype: <no-spec-url>
-* javascript.builtins.Intl.PluralRules.resolvedOptions: <no-spec-url>
-* javascript.builtins.Intl.PluralRules.select: <no-spec-url>
-* javascript.builtins.Intl.PluralRules.supportedLocalesOf: <no-spec-url>
+* javascript.builtins.Intl.PluralRules.prototype: `<no-spec-url>`
+* javascript.builtins.Intl.PluralRules.resolvedOptions: `<no-spec-url>`
+* javascript.builtins.Intl.PluralRules.select: `<no-spec-url>`
+* javascript.builtins.Intl.PluralRules.supportedLocalesOf: `<no-spec-url>`
 * javascript.builtins.JSON: https://tc39.github.io/ecma262/#sec-json-object
 * javascript.builtins.JSON.parse: https://tc39.github.io/ecma262/#sec-json.parse
 * javascript.builtins.JSON.stringify: https://tc39.github.io/ecma262/#sec-json.stringify
@@ -283,17 +283,17 @@
 * javascript.builtins.Number.prototype: https://tc39.github.io/ecma262/#sec-properties-of-the-number-prototype-object
 * javascript.builtins.Number.toExponential: https://tc39.github.io/ecma262/#sec-number.prototype.toexponential
 * javascript.builtins.Number.toFixed: https://tc39.github.io/ecma262/#sec-number.prototype.tofixed
-* javascript.builtins.Number.toInteger: <no-spec-url>
+* javascript.builtins.Number.toInteger: `<no-spec-url>`
 * javascript.builtins.Number.toLocaleString: https://tc39.github.io/ecma262/#sec-number.prototype.tolocalestring, https://tc39.github.io/ecma402/#sec-Number.prototype.toLocaleString
 * javascript.builtins.Number.toPrecision: https://tc39.github.io/ecma262/#sec-number.prototype.toprecision
-* javascript.builtins.Number.toSource: <no-spec-url>
+* javascript.builtins.Number.toSource: `<no-spec-url>`
 * javascript.builtins.Number.toString: https://tc39.github.io/ecma262/#sec-number.prototype.tostring
 * javascript.builtins.Number.valueOf: https://tc39.github.io/ecma262/#sec-number.prototype.valueof
 * javascript.builtins.Object: https://tc39.github.io/ecma262/#sec-object-objects
 * javascript.builtins.Object.prototype: https://tc39.github.io/ecma262/#sec-object.prototype
-* javascript.builtins.Object.count: <no-spec-url>
-* javascript.builtins.Object.noSuchMethod: <no-spec-url>
-* javascript.builtins.Object.parent: <no-spec-url>
+* javascript.builtins.Object.count: `<no-spec-url>`
+* javascript.builtins.Object.noSuchMethod: `<no-spec-url>`
+* javascript.builtins.Object.parent: `<no-spec-url>`
 * javascript.builtins.Object.proto: https://tc39.github.io/ecma262/#sec-additional-properties-of-the-object.prototype-object
 * javascript.builtins.Object.constructor: https://tc39.github.io/ecma262/#sec-object.prototype.constructor
 * javascript.builtins.Object.assign: https://tc39.github.io/ecma262/#sec-object.assign
@@ -303,7 +303,7 @@
 * javascript.builtins.Object.entries: https://tc39.github.io/ecma262/#sec-object.entries
 * javascript.builtins.Object.freeze: https://tc39.github.io/ecma262/#sec-object.freeze
 * javascript.builtins.Object.fromEntries: https://tc39.github.io/proposal-object-from-entries/#sec-object.fromentries
-* javascript.builtins.Object.getNotifier: <no-spec-url>
+* javascript.builtins.Object.getNotifier: `<no-spec-url>`
 * javascript.builtins.Object.getOwnPropertyDescriptor: https://tc39.github.io/ecma262/#sec-object.getownpropertydescriptor
 * javascript.builtins.Object.getOwnPropertyDescriptors: https://tc39.github.io/ecma262/#sec-object.getownpropertydescriptors
 * javascript.builtins.Object.getOwnPropertyNames: https://tc39.github.io/ecma262/#sec-object.getownpropertynames
@@ -314,25 +314,25 @@
 * javascript.builtins.Object.isFrozen: https://tc39.github.io/ecma262/#sec-object.isfrozen
 * javascript.builtins.Object.isSealed: https://tc39.github.io/ecma262/#sec-object.issealed
 * javascript.builtins.Object.keys: https://tc39.github.io/ecma262/#sec-object.keys
-* javascript.builtins.Object.observe: <no-spec-url>
+* javascript.builtins.Object.observe: `<no-spec-url>`
 * javascript.builtins.Object.preventExtensions: https://tc39.github.io/ecma262/#sec-object.preventextensions
 * javascript.builtins.Object.defineGetter: https://tc39.github.io/ecma262/#sec-object.prototype.__defineGetter__
 * javascript.builtins.Object.defineSetter: https://tc39.github.io/ecma262/#sec-object.prototype.__defineSetter__
 * javascript.builtins.Object.lookupGetter: https://tc39.github.io/ecma262/#sec-object.prototype.__lookupGetter__
 * javascript.builtins.Object.lookupSetter: https://tc39.github.io/ecma262/#sec-object.prototype.__lookupSetter__
-* javascript.builtins.Object.eval: <no-spec-url>
+* javascript.builtins.Object.eval: `<no-spec-url>`
 * javascript.builtins.Object.hasOwnProperty: https://tc39.github.io/ecma262/#sec-object.prototype.hasownproperty
 * javascript.builtins.Object.isPrototypeOf: https://tc39.github.io/ecma262/#sec-object.prototype.isprototypeof
 * javascript.builtins.Object.propertyIsEnumerable: https://tc39.github.io/ecma262/#sec-object.prototype.propertyisenumerable
 * javascript.builtins.Object.toLocaleString: https://tc39.github.io/ecma262/#sec-object.prototype.tolocalestring
-* javascript.builtins.Object.toSource: <no-spec-url>
+* javascript.builtins.Object.toSource: `<no-spec-url>`
 * javascript.builtins.Object.toString: https://tc39.github.io/ecma262/#sec-object.prototype.tostring
-* javascript.builtins.Object.unwatch: <no-spec-url>
+* javascript.builtins.Object.unwatch: `<no-spec-url>`
 * javascript.builtins.Object.valueOf: https://tc39.github.io/ecma262/#sec-object.prototype.valueof
-* javascript.builtins.Object.watch: <no-spec-url>
+* javascript.builtins.Object.watch: `<no-spec-url>`
 * javascript.builtins.Object.seal: https://tc39.github.io/ecma262/#sec-object.seal
 * javascript.builtins.Object.setPrototypeOf: https://tc39.github.io/ecma262/#sec-object.setprototypeof
-* javascript.builtins.Object.unobserve: <no-spec-url>
+* javascript.builtins.Object.unobserve: `<no-spec-url>`
 * javascript.builtins.Object.values: https://tc39.github.io/ecma262/#sec-object.values
 * javascript.builtins.Promise: https://tc39.github.io/ecma262/#sec-promise-objects
 * javascript.builtins.Promise.Promise: https://tc39.github.io/ecma262/#sec-promise-objects
@@ -350,7 +350,7 @@
 * javascript.builtins.Proxy.handler.construct: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-construct-argumentslist-newtarget
 * javascript.builtins.Proxy.handler.defineProperty: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-defineownproperty-p-desc
 * javascript.builtins.Proxy.handler.deleteProperty: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-delete-p
-* javascript.builtins.Proxy.handler.enumerate: <no-spec-url>
+* javascript.builtins.Proxy.handler.enumerate: `<no-spec-url>`
 * javascript.builtins.Proxy.handler.get: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-get-p-receiver
 * javascript.builtins.Proxy.handler.getOwnPropertyDescriptor: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-getownproperty-p
 * javascript.builtins.Proxy.handler.getPrototypeOf: https://tc39.github.io/ecma262/#sec-proxy-object-internal-methods-and-internal-slots-getprototypeof
@@ -367,7 +367,7 @@
 * javascript.builtins.Reflect.construct: https://tc39.github.io/ecma262/#sec-reflect.construct
 * javascript.builtins.Reflect.defineProperty: https://tc39.github.io/ecma262/#sec-reflect.defineproperty
 * javascript.builtins.Reflect.deleteProperty: https://tc39.github.io/ecma262/#sec-reflect.deleteproperty
-* javascript.builtins.Reflect.enumerate: <no-spec-url>
+* javascript.builtins.Reflect.enumerate: `<no-spec-url>`
 * javascript.builtins.Reflect.get: https://tc39.github.io/ecma262/#sec-reflect.get
 * javascript.builtins.Reflect.getOwnPropertyDescriptor: https://tc39.github.io/ecma262/#sec-reflect.getownpropertydescriptor
 * javascript.builtins.Reflect.getPrototypeOf: https://tc39.github.io/ecma262/#sec-reflect.getprototypeof
@@ -383,19 +383,19 @@
 * javascript.builtins.RegExp.flags: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.flags
 * javascript.builtins.RegExp.global: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.global
 * javascript.builtins.RegExp.ignoreCase: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.ignorecase
-* javascript.builtins.RegExp.input: <no-spec-url>
+* javascript.builtins.RegExp.input: `<no-spec-url>`
 * javascript.builtins.RegExp.lastIndex: https://tc39.github.io/ecma262/#sec-properties-of-regexp-instances
-* javascript.builtins.RegExp.lastMatch: <no-spec-url>
-* javascript.builtins.RegExp.lastParen: <no-spec-url>
-* javascript.builtins.RegExp.leftContext: <no-spec-url>
+* javascript.builtins.RegExp.lastMatch: `<no-spec-url>`
+* javascript.builtins.RegExp.lastParen: `<no-spec-url>`
+* javascript.builtins.RegExp.leftContext: `<no-spec-url>`
 * javascript.builtins.RegExp.multiline: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.multiline
-* javascript.builtins.RegExp.n: <no-spec-url>
+* javascript.builtins.RegExp.n: `<no-spec-url>`
 * javascript.builtins.RegExp.prototype: https://tc39.github.io/ecma262/#sec-regexp.prototype
-* javascript.builtins.RegExp.rightContext: <no-spec-url>
+* javascript.builtins.RegExp.rightContext: `<no-spec-url>`
 * javascript.builtins.RegExp.source: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.source
 * javascript.builtins.RegExp.sticky: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.sticky
 * javascript.builtins.RegExp.test: https://tc39.github.io/ecma262/#sec-regexp.prototype.test
-* javascript.builtins.RegExp.toSource: <no-spec-url>
+* javascript.builtins.RegExp.toSource: `<no-spec-url>`
 * javascript.builtins.RegExp.toString: https://tc39.github.io/ecma262/#sec-regexp.prototype.tostring
 * javascript.builtins.RegExp.unicode: https://tc39.github.io/ecma262/#sec-get-regexp.prototype.unicode
 * javascript.builtins.RegExp.@@match: https://tc39.github.io/ecma262/#sec-regexp.prototype-@@match
@@ -421,7 +421,7 @@
 * javascript.builtins.SharedArrayBuffer.slice: https://tc39.github.io/ecma262/#sec-sharedarraybuffer.prototype.slice
 * javascript.builtins.String: https://tc39.github.io/ecma262/#sec-string-objects
 * javascript.builtins.String.@@iterator: https://tc39.github.io/ecma262/#sec-string.prototype-@@iterator
-* javascript.builtins.String.anchor: <no-spec-url>
+* javascript.builtins.String.anchor: `<no-spec-url>`
 * javascript.builtins.String.big: https://tc39.github.io/ecma262/#sec-string.prototype.big
 * javascript.builtins.String.blink: https://tc39.github.io/ecma262/#sec-string.prototype.blink
 * javascript.builtins.String.bold: https://tc39.github.io/ecma262/#sec-string.prototype.bold
@@ -447,7 +447,7 @@
 * javascript.builtins.String.padEnd: https://tc39.github.io/ecma262/#sec-string.prototype.padend
 * javascript.builtins.String.padStart: https://tc39.github.io/ecma262/#sec-string.prototype.padstart
 * javascript.builtins.String.prototype: https://tc39.github.io/ecma262/#sec-string.prototype
-* javascript.builtins.String.quote: <no-spec-url>
+* javascript.builtins.String.quote: `<no-spec-url>`
 * javascript.builtins.String.raw: https://tc39.github.io/ecma262/#sec-string.raw
 * javascript.builtins.String.repeat: https://tc39.github.io/ecma262/#sec-string.prototype.repeat
 * javascript.builtins.String.replace: https://tc39.github.io/ecma262/#sec-string.prototype.replace
@@ -464,7 +464,7 @@
 * javascript.builtins.String.toLocaleLowerCase: https://tc39.github.io/ecma262/#sec-string.prototype.tolocalelowercase, https://tc39.github.io/ecma402/#sup-string.prototype.tolocalelowercase
 * javascript.builtins.String.toLocaleUpperCase: https://tc39.github.io/ecma262/#sec-string.prototype.tolocaleuppercase, https://tc39.github.io/ecma402/#sup-string.prototype.tolocaleuppercase
 * javascript.builtins.String.toLowerCase: https://tc39.github.io/ecma262/#sec-string.prototype.tolowercase
-* javascript.builtins.String.toSource: <no-spec-url>
+* javascript.builtins.String.toSource: `<no-spec-url>`
 * javascript.builtins.String.toString: https://tc39.github.io/ecma262/#sec-string.prototype.tostring
 * javascript.builtins.String.toUpperCase: https://tc39.github.io/ecma262/#sec-string.prototype.touppercase
 * javascript.builtins.String.trim: https://tc39.github.io/ecma262/#sec-string.prototype.trim
@@ -485,7 +485,7 @@
 * javascript.builtins.Symbol.species: https://tc39.github.io/ecma262/#sec-symbol.species
 * javascript.builtins.Symbol.split: https://tc39.github.io/ecma262/#sec-symbol.split
 * javascript.builtins.Symbol.toPrimitive: https://tc39.github.io/ecma262/#sec-symbol.toprimitive
-* javascript.builtins.Symbol.toSource: <no-spec-url>
+* javascript.builtins.Symbol.toSource: `<no-spec-url>`
 * javascript.builtins.Symbol.toString: https://tc39.github.io/ecma262/#sec-symbol.prototype.tostring
 * javascript.builtins.Symbol.toStringTag: https://tc39.github.io/ecma262/#sec-symbol.tostringtag
 * javascript.builtins.Symbol.unscopables: https://tc39.github.io/ecma262/#sec-symbol.unscopables
@@ -514,7 +514,7 @@
 * javascript.builtins.TypedArray.lastIndexOf: https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.lastindexof
 * javascript.builtins.TypedArray.length: https://tc39.github.io/ecma262/#sec-get-%typedarray%.prototype.length
 * javascript.builtins.TypedArray.map: https://tc39.github.io/ecma262/#sec-%typedarray%.prototype.map
-* javascript.builtins.TypedArray.move: <no-spec-url>
+* javascript.builtins.TypedArray.move: `<no-spec-url>`
 * javascript.builtins.TypedArray.name: https://tc39.github.io/ecma262/#sec-properties-of-the-typedarray-constructors
 * javascript.builtins.TypedArray.of: https://tc39.github.io/ecma262/#sec-%typedarray%.of
 * javascript.builtins.TypedArray.prototype: https://tc39.github.io/ecma262/#sec-properties-of-the-%typedarrayprototype%-object
@@ -537,7 +537,7 @@
 * javascript.builtins.Uint8Array: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.Uint8ClampedArray: https://tc39.github.io/ecma262/#table-49
 * javascript.builtins.WeakMap: https://tc39.github.io/ecma262/#sec-weakmap-objects
-* javascript.builtins.WeakMap.clear: <no-spec-url>
+* javascript.builtins.WeakMap.clear: `<no-spec-url>`
 * javascript.builtins.WeakMap.delete: https://tc39.github.io/ecma262/#sec-weakmap.prototype.delete
 * javascript.builtins.WeakMap.get: https://tc39.github.io/ecma262/#sec-weakmap.prototype.get
 * javascript.builtins.WeakMap.has: https://tc39.github.io/ecma262/#sec-weakmap.prototype.has
@@ -545,15 +545,15 @@
 * javascript.builtins.WeakMap.set: https://tc39.github.io/ecma262/#sec-weakmap.prototype.set
 * javascript.builtins.WeakSet: https://tc39.github.io/ecma262/#sec-weakset-objects
 * javascript.builtins.WeakSet.add: https://tc39.github.io/ecma262/#sec-weakset.prototype.add
-* javascript.builtins.WeakSet.clear: <no-spec-url>
+* javascript.builtins.WeakSet.clear: `<no-spec-url>`
 * javascript.builtins.WeakSet.delete: https://tc39.github.io/ecma262/#sec-weakset.prototype.delete
 * javascript.builtins.WeakSet.has: https://tc39.github.io/ecma262/#sec-weakset.prototype.has
 * javascript.builtins.WeakSet.prototype: https://tc39.github.io/ecma262/#sec-weakset.prototype
 * javascript.builtins.WebAssembly: https://webassembly.github.io/spec/js-api/#the-webassembly-object
 * javascript.builtins.WebAssembly.CompileError: https://webassembly.github.io/spec/js-api/#constructor-properties-of-the-webassembly-object, https://tc39.github.io/ecma262/#sec-native-error-types-used-in-this-standard
 * javascript.builtins.WebAssembly.Global: https://webassembly.github.io/spec/js-api/#globals
-* javascript.builtins.WebAssembly.Global.value: <no-spec-url>
-* javascript.builtins.WebAssembly.Global.valueOf: <no-spec-url>
+* javascript.builtins.WebAssembly.Global.value: `<no-spec-url>`
+* javascript.builtins.WebAssembly.Global.valueOf: `<no-spec-url>`
 * javascript.builtins.WebAssembly.Instance: https://webassembly.github.io/spec/js-api/#webassemblyinstance-objects
 * javascript.builtins.WebAssembly.Instance.exports: https://webassembly.github.io/spec/js-api/#webassemblyinstance-objects
 * javascript.builtins.WebAssembly.Instance.prototype: https://webassembly.github.io/spec/js-api/#webassemblymodule-objects
@@ -594,7 +594,7 @@
 * javascript.builtins.parseInt: https://tc39.github.io/ecma262/#sec-parseint-string-radix
 * javascript.builtins.undefined: https://tc39.github.io/ecma262/#sec-undefined
 * javascript.builtins.unescape: https://tc39.github.io/ecma262/#sec-unescape-string
-* javascript.builtins.uneval: <no-spec-url>
+* javascript.builtins.uneval: `<no-spec-url>`
 * javascript.classes: https://tc39.github.io/ecma262/#sec-class-definitions
 * javascript.classes.constructor: https://tc39.github.io/ecma262/#sec-static-semantics-constructormethod
 * javascript.classes.extends: https://tc39.github.io/ecma262/#sec-class-definitions
@@ -602,7 +602,7 @@
 * javascript.functions: https://tc39.github.io/ecma262/#sec-function-definitions
 * javascript.functions.arguments: https://tc39.github.io/ecma262/#sec-arguments-exotic-objects
 * javascript.functions.arguments.callee: https://tc39.github.io/ecma262/#sec-arguments-exotic-objects
-* javascript.functions.arguments.caller: <no-spec-url>
+* javascript.functions.arguments.caller: `<no-spec-url>`
 * javascript.functions.arguments.length: https://tc39.github.io/ecma262/#sec-arguments-exotic-objects
 * javascript.functions.arguments.@@iterator: https://tc39.github.io/ecma262/#sec-createunmappedargumentsobject, https://tc39.github.io/ecma262/#sec-createmappedargumentsobject
 * javascript.functions.arrow_functions: https://tc39.github.io/ecma262/#sec-arrow-function-definitions
@@ -612,8 +612,8 @@
 * javascript.functions.get: https://tc39.github.io/ecma262/#sec-method-definitions
 * javascript.functions.set: https://tc39.github.io/ecma262/#sec-method-definitions
 * javascript.grammar.template_literals: https://tc39.github.io/ecma262/#sec-template-literals
-* javascript.grammar.trailing_commas: <no-spec-url>
-* javascript.operators.array_comprehensions: <no-spec-url>
+* javascript.grammar.trailing_commas: `<no-spec-url>`
+* javascript.operators.array_comprehensions: `<no-spec-url>`
 * javascript.operators.async_function_expression: https://tc39.github.io/ecma262/#sec-async-function-definitions
 * javascript.operators.await: https://tc39.github.io/ecma262/#sec-async-function-definitions
 * javascript.operators.class: https://tc39.github.io/ecma262/#sec-class-definitions
@@ -621,14 +621,14 @@
 * javascript.operators.conditional: https://tc39.github.io/ecma262/#sec-conditional-operator
 * javascript.operators.delete: https://tc39.github.io/ecma262/#sec-delete-operator
 * javascript.operators.destructuring: https://tc39.github.io/ecma262/#sec-destructuring-assignment
-* javascript.operators.expression_closures: <no-spec-url>
+* javascript.operators.expression_closures: `<no-spec-url>`
 * javascript.operators.function: https://tc39.github.io/ecma262/#sec-function-definitions
 * javascript.operators.function_star: https://tc39.github.io/ecma262/#sec-generator-function-definitions
-* javascript.operators.generator_comprehensions: <no-spec-url>
+* javascript.operators.generator_comprehensions: `<no-spec-url>`
 * javascript.operators.grouping: https://tc39.github.io/ecma262/#sec-grouping-operator
 * javascript.operators.in: https://tc39.github.io/ecma262/#sec-relational-operators
 * javascript.operators.instanceof: https://tc39.github.io/ecma262/#sec-relational-operators
-* javascript.operators.legacy_generator_function: <no-spec-url>
+* javascript.operators.legacy_generator_function: `<no-spec-url>`
 * javascript.operators.new: https://tc39.github.io/ecma262/#sec-new-operator
 * javascript.operators.new_target: https://tc39.github.io/ecma262/#sec-built-in-function-objects
 * javascript.operators.object_initializer: https://tc39.github.io/ecma262/#sec-object-initializer
@@ -640,7 +640,7 @@
 * javascript.operators.void: https://tc39.github.io/ecma262/#sec-void-operator
 * javascript.operators.yield: https://tc39.github.io/ecma262/#prod-YieldExpression
 * javascript.operators.yield_star: https://tc39.github.io/ecma262/#sec-generator-function-definitions-runtime-semantics-evaluation
-* javascript.statements.legacy_generator_function: <no-spec-url>
+* javascript.statements.legacy_generator_function: `<no-spec-url>`
 * javascript.statements.async_function: https://tc39.github.io/ecma262/#sec-async-function-definitions
 * javascript.statements.block: https://tc39.github.io/ecma262/#sec-block
 * javascript.statements.break: https://tc39.github.io/ecma262/#sec-break-statement
@@ -654,7 +654,7 @@
 * javascript.statements.empty: https://tc39.github.io/ecma262/#sec-empty-statement
 * javascript.statements.export: https://tc39.github.io/ecma262/#sec-exports
 * javascript.statements.for: https://tc39.github.io/ecma262/#sec-for-statement
-* javascript.statements.for_each_in: <no-spec-url>
+* javascript.statements.for_each_in: `<no-spec-url>`
 * javascript.statements.for_in: https://tc39.github.io/ecma262/#sec-for-in-and-for-of-statements
 * javascript.statements.for_of: https://tc39.github.io/ecma262/#sec-for-in-and-for-of-statements
 * javascript.statements.function: https://tc39.github.io/ecma262/#sec-function-definitions
